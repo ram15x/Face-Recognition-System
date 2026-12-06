@@ -1,7 +1,5 @@
 # FaceAttend
 
-**Walk up. Get recognised. Marked present.**
-
 FaceAttend is attendance by face recognition that runs in the browser. People register once in front of the webcam, then are marked present automatically when they walk up to the camera. A dashboard shows who is in, who is missing, and exports CSV.
 
 [![CI](https://github.com/ram15x/Face-Recognition-System/actions/workflows/ci.yml/badge.svg)](https://github.com/ram15x/Face-Recognition-System/actions/workflows/ci.yml)
@@ -9,10 +7,6 @@ FaceAttend is attendance by face recognition that runs in the browser. People re
 ![Attendance dashboard](docs/dashboard.png)
 
 *Screenshots use made-up demo data (`python -m faceattend.demo`).*
-
-## How it helps
-
-Roll calls and sign-in sheets take time and are easy to fake or forget. FaceAttend replaces them with a camera at the door: nobody queues, nobody signs for a friend, and the day's attendance is ready as soon as the last person walks in. It needs only a laptop and a webcam, or any machine a browser can reach.
 
 ## What it does
 
